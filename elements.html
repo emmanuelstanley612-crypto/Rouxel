@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning HTML</title>
+</head>
+<body>
+
+    <h2>List of Fruits</h2>
+    <ol type="a">
+        <li>Orange</li>
+        <li>Apple</li>
+        <li>Melon</li>
+        <li>Melon</li>
+        <li>Melon</li>
+        <li>Melon</li>
+        <li>Melon</li>
+    </ol>
+
+    <h2>Unordered List Items of Fruits</h2>
+    <ul type="star">
+        <li>Orange</li>
+        <li>Apple</li>
+        <li>Melon</li>
+        <li>Melon</li>
+        <li>Melon</li>
+        <li>Melon</li>
+        <li>Melon</li>
+    </ul>
+    
+    <h2>Anchor Tag</h2>
+    <a href="https://google.com" target="_blank">Visit <br> Google Here</a>
+
+    <h2>Horizontal tag</h2>
+
+    <h2>Learning is <span style="color: red;">great</span></h2>
+    <hr>
+
+    <img src="images/pexels (2).jpg" width="40%" alt="House image">
+
+    <video src="video/pixel.mp4" muted poster="images/pexels (2).jpg" width="50%" controls></video>
+
+    <div>
+        <div>
+            <h1>Wlcome</h1>
+            <div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci, harum. Ullam repellat nihil ex sapiente laudantium inventore neque provident quidem.</p>
+                <button>Read More</button>
+            </div>
+            <div>
+                <h1>good boy</h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quae eligendi quasi perferendis at nesciunt quia provident magnam tenetur doloremque beatae.</p>
+
+            </div>
+        </div>
+    </div>
+    <section>
+        <header>
+            <img src="" alt="" class="logo">
+            <nav>
+                <ul>
+                    <li>Home</li>
+                    <li>Home</li>
+                    <li>Home</li>
+                    <li>Home</li>
+                    <li>Home</li>
+                    <li>Home</li>
+                </ul>
+            </nav>
+        </header>
+    </section>
+    <section>
+        <div class="container">
+            <div class="left">
+                <img src="images/pexels (1).jpg" alt="">
+            </div>
+            <div class="right">
+                <h2>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eveniet minima consequuntur corrupti eius voluptate vel accusantium aspernatur porro cupiditate id!</h2>
+            </div>
+        </div>
+    </section>
+    <section>
+        <caption>Hello there every one</caption>
+        <b>Hello there</b>
+        <i>hello there</i>
+        
+    </section>
+
+    <h2>Table</h2>
+
+    <table border="1" width="70%">
+        <thead>
+            <tr>
+                <th>S/N</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>PhoneNumber</th>
+                <th>Remark</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1.</td>
+                <td>Joy Karen</td>
+                <td>11 years old</td>
+                <td>08078678677</td>
+                <td rowspan="2">She is a clean girl</td>
+            </tr>
+            <tr>
+                <td>2.</td>
+                <td>Eman Karen</td>
+                <td>8 years old</td>
+                <td>09078678677</td>
+                <!-- <td>He is a clean Boy</td> -->
+            </tr>
+            <tr>
+                <td>1.</td>
+                <td>Joy Karen</td>
+                <td>11 years old</td>
+                <td>08078678677</td>
+                <td>She is a clean girl</td>
+            </tr>
+            <tr>
+                <td>1.</td>
+                <td colspan="2">Joy Karen</td>
+                <!-- <td>11 years old</td> -->
+                <td>08078678677</td>
+                <td>She is a clean girl</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <h2>LearningForms</h2>
+
+    <form method="get" action="">
+        <div>
+            <label for="firstname">First Name:</label>
+            <input type="text" name="firstname" id="firstname" placeholder="Enter your firstname" required>
+        </div>
+        <div>
+            <label for="age">Age</label>
+            <input max="20" min="12" type="number" name="age" id="age">
+        </div>
+        
+
+        <div>
+            <label for="gender">Gender:</label>
+            <label for="male">Male</label>
+            <input type="radio" name="female" id="male">
+            <label for="female">Female</label>
+            <input type="radio" name="female" id="female">
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="" required>
+        </div>
+
+        <div>
+            <label for="date">DOB</label>
+            <input type="date" name="" id="">
+        </div>
+<div>
+    <label for="Apple">Appointment</label>
+    <input type="datetime-local" name="" id="">
+</div>
+<div>
+    <label for="color">Color</label>
+    <input type="color" name="" id="">
+</div>
+
+<div>
+    <label for="message"> Message Us</label>
+    <textarea name="message" id="message" cols="20" rows="10"></textarea>
+</div>
+
+<div>
+    <input type="reset" value="Reset">
+</div>
+<div>
+    <label for="password">Password</label>
+    <input type="password" name="password" id="">
+</div>
+<div>
+    <label for="files">upload files:</label>
+    <input type="file" name="" id="">
+</div>
+
+<div>
+    <label for="state">Select state</label>
+    <select name="state" id="">
+        <option value="lagos">Select state</option>
+        <option value="lagos">Lagos</option>
+        <option value="lagos">Oyo</option>
+        <option value="lagos">Abuja</option>
+        <option value="lagos">Ekiti</option>
+        <option value="lagos">Anambra</option>
+    </select>
+</div>
+
+
+        <button type="submit">Submit</button>
+
+
+    </form>
+
+    <!-- 
+    Login Form
+    Register Form
+    Account Form
+    Job form
+    Enquiry Form
+    Contact Form
+    Health Form
+    Guarantors Form
+    
+    
+    -->
+
+</body>
+</html>
